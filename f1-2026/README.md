@@ -8,18 +8,17 @@ Monte Carlo simulations of a constructed 2026 Formula 1 season (23 races, 6 driv
 - `F1_2026_Constructors_Championship_Weekly_Tracker.ipynb` — Constructors' championship odds.
 - `F1_2026_Runner_Up_Odds_Weekly_Tracker.ipynb` — Odds of finishing 2nd in the drivers' championship (P2).
 
-## Status after Race 22 (Qatar GP)
+## Final standings after Race 23 (Abu Dhabi GP) — season complete
 
-- Drivers: Antonelli 427, Verstappen 316, Russell 282, Hamilton 275, Norris 274, Leclerc 256. Antonelli has clinched the title — 100% in the simulation, with 25 points left in the last race.
-- Constructors: Mercedes 709, Ferrari 531, McLaren 456, Red Bull 456. Mercedes have clinched the title — 100% in the simulation.
-- Runner-up (P2): Verstappen 100%, Russell 0%, Hamilton 0%, Norris 0%, Leclerc 0%.
-- Remaining race: Abu Dhabi GP (23).
+- Drivers: Antonelli 442, Verstappen 341, Russell 294, Norris 284, Hamilton 283, Leclerc 262. Antonelli is champion by 101 points; Verstappen is runner-up by 47 points.
+- Constructors: Mercedes 736, Ferrari 545, Red Bull 485, McLaren 484. Mercedes are champions by 191 points; Red Bull take P3 by 1 point over McLaren.
+- No races remain, so the notebooks now return the final standings rather than simulating.
 
 ## Method
 
-- Each simulation draws a driver's or team's points for each remaining race from their actual race results so far, and repeats that 1,000,000 times (100,000 for the championship notebook).
+- Each simulation drew a driver's or team's points for each remaining race from their actual race results so far, and repeated that 1,000,000 times (100,000 for the championship notebook).
 - The random generator is seeded (`np.random.default_rng(2026)`), so re-running a notebook gives the same results.
-- `Race_Points` are finish-position points only (25-18-15-12-10-8-6-4-2-1). Sprint points and the fastest-lap point are excluded from the simulation pool — for example, Antonelli has 396 race points vs 427 points scored.
+- `Race_Points` are finish-position points only (25-18-15-12-10-8-6-4-2-1). Sprint points and the fastest-lap point are excluded from the simulation pool — for example, Antonelli has 411 race points vs 442 points scored.
 - DNFs count as 0 points in the simulation.
 
 ## Data files
